@@ -1,0 +1,160 @@
+    body {
+      font-family: 'Hanken Grotesk', sans-serif;
+      background-color:   hsl(221, 100%, 96%);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: none;
+      height: 100vh;
+      width: 700px;
+      margin: 0;
+      align-items: center;
+      justify-items: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .column-1 {
+      background-color: hsla(256, 72%, 46%, 1);
+      color: white;
+      border-radius: 15px;
+      padding: 30px;
+      width: 300px;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0%;
+    }
+    .column-2{
+      background-color:  hsl(0, 0%, 100%);
+      height:400px;
+      width: 300px;
+      border-radius: 0px 20px 20px 0px;
+      border-top-left-radius: -50%;
+      padding: 30px; 
+    }
+    li {
+      list-style: none;
+      background-color: hsl(210, 60%, 98%);
+      border-radius: 10px;
+      margin-bottom: 10px;
+      padding: 10px;
+      font-weight: bold;
+      height: 30px;
+    }
+    img {
+      margin-right: 20px;
+    }
+  
+
+    ul {
+      padding: 0;
+      list-style: none;
+
+    }
+    .reaction {
+      background-color: hsl(0, 100%, 95%);
+      color: hsl(0, 100%, 67%);
+    }
+    .memory {
+      background-color: hsl(39, 100%, 95%);
+      color: hsl(39, 100%, 56%);
+    }
+    .verbal {
+      background-color: hsl(166, 100%, 95%);
+      color: hsl(166, 100%, 67%);
+    }
+    .visual {
+      background-color: hsl(234, 85%, 95%);
+      color: hsl(234, 85%, 67%);
+    }
+    button {
+      background-color: hsl(224, 30%, 27%);
+      color: hsl(0, 0%, 100%);
+      border: none;
+      border-radius:30px;
+      width: 300px;
+      height:50px;
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 50px;
+      cursor: pointer;      
+      font-weight: bold;
+    }
+
+    .score{
+      background-color:hsl(252, 100%, 67%) ;
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      margin-top: 20px;
+      background-color: transparent;
+      box-shadow: 15px 15px 15px hsl(252, 100%, 67%, 0.3);
+    
+    }
+    .score h3{
+      font-size: 50px;
+      margin: 0;
+      font-family: Hanken Grotesk, sans-serif;
+    }
+
+    .score h4{
+      font-size: 15px;
+      margin: 0;
+      font-family: Hanken Grotesk, sans-serif;
+      font-weight: light;
+      color:  hsl(241, 100%, 89%);
+    }
+    p{
+      text-align: center;
+      width: 230px;
+      font-weight: light;
+      color:hsl(241, 100%, 89%) ;
+    }
+
+    span{
+      color:hsl(241, 100%, 89%);
+      float: right;
+      font-weight: light;
+     margin: 05px; 
+    }
+    span em{
+      color: hsl(224, 30%, 27%);
+      font-weight: bolder;
+      font-style: normal;
+    }
+    h4{
+     color: hsl(241, 100%, 89%);
+     margin-top: 0;
+     margin-bottom: 20px;
+     font-size: 20px;
+    }
+    li:hover{
+      opacity: 0.5;
+      cursor: pointer;
+    }
+
+    @media(max-width:400px){
+      /* Mobile styles font*/
+      body{
+        grid-template-columns: 1fr;
+        height: 100vh;
+        width: 100%;
+        margin: 0;
+      }
+      .column-1, .column-2{
+        height: auto;
+        border-radius: 10px;
+      }
+     
+      }
+      button{
+        width: 100%;
+    }
+
+ 
